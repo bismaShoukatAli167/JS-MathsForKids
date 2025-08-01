@@ -1,0 +1,139 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+ body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+  height: 100vh;
+  overflow: hidden;
+}
+
+.main{
+   
+  min-height: 100vh;     
+  width: 100%;
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+
+ .welcomeScreen {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+   
+ color: #333;
+  text-align: center;
+animation: popLoop 2s ease-in-out infinite;
+
+}
+
+.welcomeScreen h1 {
+  font-size: 42px;
+  margin-bottom: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: bold;
+  color: #ffffff;
+  animation: popLoop 2s ease-in-out infinite;
+}
+
+.welcomeScreen p {
+  color:plum;
+  margin-bottom: 80px;
+   margin-top: 2px; 
+    animation: popLoop 2s ease-in-out infinite;
+    font-size: 20px;
+}
+.choise {
+  width: 100%;
+  max-width: 360px;
+  min-height: 300px;
+ display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+
+
+@keyframes popLoop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+
+  .outputBox {
+  background: rgba(255, 255, 255, 0.85);
+  color: #4b0082;
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  font-size: 20px;
+  text-align: center;
+  animation: fadeIn 1s ease-in;
+  margin-top: 30px;
+}
+
+.outputBox h2 {
+  font-size: 28px;
+  color: #8e44ad;
+  margin-bottom: 15px;
+  font-weight: bold;
+  margin-top: 30px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.countBox {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px; 
+  max-width: 100%;
+  padding: 20px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+.countBox span {
+  background: #e0c3fc;
+  color: #333;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+
+
